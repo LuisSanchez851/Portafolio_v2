@@ -81,7 +81,7 @@ function App() {
 
           {/* Título */}
           <h1 className="text-4xl md:text-6xl font-extrabold leading-tight mt-6">
-            Software developer, <br className="hidden md:block" />
+            <span className="text-purple-500">Software developer,</span> <br className="hidden md:block" />
             founder, and tech enthusiast.
           </h1>
 
@@ -203,7 +203,7 @@ function App() {
             >
               <img
                 src="/assets/img/ImagenRefeKoyag.png" // CORREGIDO
-                alt="Tester e Integraciones a sistemas"
+                alt="Automatizaciones y procesos"
                 className="w-full h-64 object-cover transition duration-500 group-hover:scale-105 group-hover:-rotate-2 group-hover:brightness-110"
               />
 
@@ -212,17 +212,15 @@ function App() {
               <div className="absolute inset-0 p-6 flex flex-col justify-between">
                 <div>
                   <p className="text-sm text-white/70 group-hover:text-white">
-                    2024
+                    2026
                   </p>
                   <h4 className="text-2xl font-extrabold text-white group-hover:text-purple-500">
-                    Tester e Integraciones a sistemas
+                    Automatizaciones y procesos
                   </h4>
                   <p className="text-sm text-white/90 mt-2">
-                    Descubrimiento de herramientas necesarias para el entorno de
-                    plataformas, investigacion de requisitor, proceso de
-                    integracion, pruebas en entornos de pruebas, simulando
-                    entornos productivos, documentacion del proceso y
-                    resultados.
+                    Diseño e implementación de soluciones de automatización para optimizar procesos operativos y administrativos.
+                    Automatización de tareas repetitivas, integración de sistemas y desarrollo de herramientas personalizadas para mejorar la eficiencia operativa.
+                    Optimización de flujos de trabajo, reducción de tiempos de ejecución y mejora en la calidad de los procesos.
                   </p>
                 </div>
 
@@ -359,16 +357,16 @@ function App() {
               <h4 className="text-xl font-bold mb-4">Experiencia Laboral</h4>
               <div className="flex flex-col gap-6">
 
-                                {/* Empresa 3 */}
+                {/* Empresa 3 */}
                 <div className="flex items-center justify-between">
                   <div className="flex items-center gap-4">
                     <img
                       src="/assets/img/massylogo.png" // CORREGIDO
-                      alt="Koyag"
+                      alt="MASSY ENERGY Colombia"
                       className="w-10 h-10 rounded-full"
                     />
                     <div>
-                      <p className="text-sm font-semibold">Koyag</p>
+                      <p className="text-sm font-semibold">MASSY ENERGY Colombia</p>
                       <p className="text-sm text-gray-600 dark:text-white/70">
                         Practicante de automatizaciones y procesos
                       </p>
@@ -535,7 +533,7 @@ function App() {
         </section>
       </main>
 
-{/* Footer */}
+      {/* Footer */}
       <footer className="text-center py-8 flex flex-col items-center gap-3">
         <img
           src="/public/assets/img/Logo-LS.png"

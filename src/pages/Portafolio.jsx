@@ -67,7 +67,7 @@ function Portafolio() {
             className="w-24 h-24 rounded-full object-cover mx-auto"
           />
           <h1 className="text-4xl md:text-6xl font-extrabold mt-6">
-            Mi Portafolio <br /> y Experiencia
+            Mi Portafolio <br /> y <span className="text-purple-500">Experiencia</span>
           </h1>
           <p className="text-lg md:text-xl text-gray-400 mt-4 max-w-2xl mx-auto">
             Soy Luis Sanchez, Desarrollador Fullstack y entusiasta de la

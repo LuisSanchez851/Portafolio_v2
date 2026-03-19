@@ -57,7 +57,7 @@ function Proyectos() {
         <section className="text-center mb-16">
           <h1 className="text-4xl md:text-6xl font-extrabold">
             Mis Proyectos <br />
-            <span className="text-purple-500">y Experimentos</span>
+            y <span className="text-purple-500"> Experimentos</span>
           </h1>
           <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
             Aquí te muestro algunos de los proyectos en los que he trabajado,

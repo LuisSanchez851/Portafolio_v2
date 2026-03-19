@@ -57,8 +57,9 @@ function Home() {
           {/* Columna izquierda - texto */}
           <div className="md:col-span-2">
             <h1 className="text-4xl md:text-6xl font-extrabold mb-8">
-              Soy Luis Sánchez. <br />
-              Vivo en Bogotá, Colombia, donde desarrollo el futuro.
+              Soy 
+              <span className="text-purple-500"> Luis Sánchez</span>,  <br />
+              Vivo en Bogotá,  <br /> donde me desarrollo para el futuro.
             </h1>
 
             <p className="text-lg text-gray-600 dark:text-gray-400 mb-6">
@@ -218,6 +219,10 @@ function Home() {
               {
                 fecha: "2025",
                 evento: "Practicante en Brandstrat - Desarrollo",
+              },
+              {
+                fecha: "2026",
+                evento: "Practicante en MASSY ENERGY Colombia - Automatizaciones y procesos",
               },
               {
                 fecha: "2026",
