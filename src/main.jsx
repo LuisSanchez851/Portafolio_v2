@@ -10,6 +10,7 @@ import Portafolio from './pages/Portafolio.jsx';
 import Blog from './pages/Blog.jsx';
 import BlogPost1 from './pages/BlogPost1.jsx';
 import BaseDatosCompleta from './pages/BaseDatosCompleta.jsx';
+import TesterIntegracion from './pages/TesterIntegracion.jsx';
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
@@ -22,6 +23,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path='/blog' element={<Blog />} />
         <Route path="/blog/post-1" element={<BlogPost1 />} />
         <Route path='/basedatoscompleta' element={<BaseDatosCompleta />} />
+        <Route path='/testerintegracion' element={<TesterIntegracion />} />
       </Routes>
     </BrowserRouter>
   </React.StrictMode>

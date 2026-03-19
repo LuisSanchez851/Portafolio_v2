@@ -84,6 +84,15 @@ function Portafolio() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {[
+                            {
+                id: 3,
+                logo: "/public/assets/img/massylogo.png",
+                empresa: "MASSY ENERGY Colombia",
+                cargo: "Practicante de automatizaciones y procesos",
+                periodo: "Enero -   Actualidad",
+                descripcion:
+                  "Desarrolloactividades de modelacion de procesos, automatizacion de tareas repetitivas, soporte a usuarios y mantenimiento de sistemas de informacion.",
+              },
               {
                 id: 1,
                 logo: "/public/assets/img/Logo-Brandstrat.webp",
@@ -216,8 +225,9 @@ function Portafolio() {
         {/* Botón Descargar CV */}
         <div className="mt-10 flex justify-center">
           <a
-            href={asset("assets/LuisSanchezCV.pdf")}
-            download
+            href="/assets/document/Luis Sanchez CV.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
             className="bg-purple-600 hover:bg-purple-700 px-6 py-3 rounded-lg text-white font-semibold transition"
           >
             Descargar CV ↓

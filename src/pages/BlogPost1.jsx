@@ -125,8 +125,8 @@ function BlogPost() {
       {/* Footer */}
       <footer className="text-center py-8 flex flex-col items-center gap-3">
         <img
-          src="/public/assets/img/Logo LS.png"
-          alt="Logo Luis Sanchez"
+          src="/public/assets/img/Logo-LS.png"
+          alt="Logo Luis Sánchez"
           className="w-14 h-14"
         />
         <div className="flex gap-6 text-2xl">

@@ -156,7 +156,7 @@ function App() {
 
             {/* Proyecto 2 */}
             <a
-              href="/proyecto-koyag"
+              href="/testerintegracion"
               target="_blank"
               rel="oopener noreferrer"
               className="group relative min-w-[300px] md:min-w-[450px] rounded-2xl overflow-hidden shadow-lg cursor-pointer"
@@ -358,6 +358,27 @@ function App() {
             <div className="bg-white dark:bg-neutral-900 text-black dark:text-white rounded-2xl p-8 shadow-lg self-center max-w-[380px]">
               <h4 className="text-xl font-bold mb-4">Experiencia Laboral</h4>
               <div className="flex flex-col gap-6">
+
+                                {/* Empresa 3 */}
+                <div className="flex items-center justify-between">
+                  <div className="flex items-center gap-4">
+                    <img
+                      src="/assets/img/massylogo.png" // CORREGIDO
+                      alt="Koyag"
+                      className="w-10 h-10 rounded-full"
+                    />
+                    <div>
+                      <p className="text-sm font-semibold">Koyag</p>
+                      <p className="text-sm text-gray-600 dark:text-white/70">
+                        Practicante de automatizaciones y procesos
+                      </p>
+                    </div>
+                  </div>
+                  <p className="text-sm text-gray-500 dark:text-white/50">
+                    Enero - Actualidad
+                  </p>
+                </div>
+
                 {/* Empresa 1 */}
                 <div className="flex items-center justify-between">
                   <div className="flex items-center gap-4">
@@ -400,9 +421,14 @@ function App() {
               </div>
 
               {/* Botón de descargar CV */}
-              <button className="mt-6 w-full bg-purple-600 hover:bg-purple-700 text-white py-2 rounded-lg transition">
+              <a
+                href="/assets/document/Luis Sanchez CV.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-6 w-full bg-purple-600 hover:bg-purple-700 text-white py-2 rounded-lg transition block text-center"
+              >
                 Descargar CV ↓
-              </button>
+              </a>
             </div>
           </div>
         </section>
